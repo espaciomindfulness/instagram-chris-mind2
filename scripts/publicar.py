@@ -295,7 +295,12 @@ def main() -> int:
         cuando = momento_de(post, tz)
         if cuando > ahora:
             continue
-        if ahora - cuando > timedelta(hours=GRACIA_HORAS):
+        # Un post atado a su dia ("hoy vence", "esta noche") no sirve al dia
+        # siguiente. El 30/11/2026 un "hoy es el ultimo dia" tropezo a la
+        # maniana y salio el 01/12 con la fecha mal. Con "solo_ese_dia": true,
+        # si se le pasa el dia se cae en vez de publicarse tarde.
+        fuera_de_dia = bool(post.get("solo_ese_dia")) and ahora.date() > cuando.date()
+        if fuera_de_dia or ahora - cuando > timedelta(hours=GRACIA_HORAS):
             vencidos.append((post, cuando))
         else:
             listos.append((cuando, post))
@@ -312,7 +317,10 @@ def main() -> int:
         # Conservamos el error original: es el dato que sirve para diagnosticar,
         # y antes se perdia al pisarlo con el aviso de vencimiento.
         anterior = post.get("nota")
-        post["nota"] = f"Se paso mas de {GRACIA_HORAS}h de {cuando:%Y-%m-%d %H:%M} sin publicarse."
+        if post.get("solo_ese_dia") and ahora.date() > cuando.date():
+            post["nota"] = f"Era solo para el {cuando:%Y-%m-%d} y ese dia no llego a salir."
+        else:
+            post["nota"] = f"Se paso mas de {GRACIA_HORAS}h de {cuando:%Y-%m-%d %H:%M} sin publicarse."
         if anterior:
             post["nota"] += f" | Ultimo error: {anterior}"
         lineas.append(f"- VENCIDO `{post['id']}` (estaba para {cuando:%d/%m %H:%M})")
