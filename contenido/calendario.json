@@ -168,13 +168,15 @@
     },
     {
       "tipo": "reel",
-      "estado": "pendiente",
+      "estado": "publicado",
       "compartir_en_feed": true,
       "id": "reel4-el-mapa",
       "fecha": "2026-12-03",
       "hora": "18:15",
       "archivo": "04_el_mapa.mp4",
-      "caption": "Llega alguien con ansiedad, pero también con evitación y autocrítica. No entra en una sola casilla del manual. ¿Por dónde empezás?\n\nUn criterio simple: mirá qué proceso predomina.\n\n· Rumiación → empezá por la atención\n· Autocrítica → empezá por la compasión\n· Evitación → empezá por la flexibilidad psicológica\n\nRara vez viene un proceso solo. Pero casi siempre hay uno que manda, y por ahí se empieza.\n\n—\nChristian Arpa · Psicólogo (UBA) · MBSR Teacher (GMC)\nDirijo el Diplomado en Psicoterapia Basada en Procesos.\n\n#psicologia #act #mindfulness #psicoterapia #clinica #saludmental #formacion"
+      "caption": "Llega alguien con ansiedad, pero también con evitación y autocrítica. No entra en una sola casilla del manual. ¿Por dónde empezás?\n\nUn criterio simple: mirá qué proceso predomina.\n\n· Rumiación → empezá por la atención\n· Autocrítica → empezá por la compasión\n· Evitación → empezá por la flexibilidad psicológica\n\nRara vez viene un proceso solo. Pero casi siempre hay uno que manda, y por ahí se empieza.\n\n—\nChristian Arpa · Psicólogo (UBA) · MBSR Teacher (GMC)\nDirijo el Diplomado en Psicoterapia Basada en Procesos.\n\n#psicologia #act #mindfulness #psicoterapia #clinica #saludmental #formacion",
+      "publicado_en": "2026-12-03T22:49:19-03:00",
+      "media_id": "18119434079175583"
     },
     {
       "tipo": "reel",
