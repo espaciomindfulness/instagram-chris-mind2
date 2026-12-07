@@ -180,13 +180,15 @@
     },
     {
       "tipo": "reel",
-      "estado": "pendiente",
+      "estado": "publicado",
       "compartir_en_feed": true,
       "id": "reel5-no-alcanza-un-video",
       "fecha": "2026-12-07",
       "hora": "18:15",
       "archivo": "05_no_alcanza_un_video.mp4",
-      "caption": "Un mapa lo entendés rápido. Dominarlo en la clínica es otra cosa.\n\nLeer en tiempo real lo que le pasa a quien tenés enfrente, elegir el proceso justo e integrarlo en la sesión sin que se vuelva una receta: eso no se aprende mirando un video.\n\nLa teoría la podés estudiar por tu cuenta, a tu ritmo, frente a una pantalla. La clínica se entrena en vivo: casos, role-playing, supervisión, alguien que te devuelve lo que hiciste bien y lo que conviene ajustar.\n\nLas dos cosas hacen falta.\n\n—\nChristian Arpa · Psicólogo (UBA) · MBSR Teacher (GMC)\nDirijo el Diplomado en Psicoterapia Basada en Procesos.\n\n#psicologia #act #mindfulness #psicoterapia #clinica #saludmental #formacion"
+      "caption": "Un mapa lo entendés rápido. Dominarlo en la clínica es otra cosa.\n\nLeer en tiempo real lo que le pasa a quien tenés enfrente, elegir el proceso justo e integrarlo en la sesión sin que se vuelva una receta: eso no se aprende mirando un video.\n\nLa teoría la podés estudiar por tu cuenta, a tu ritmo, frente a una pantalla. La clínica se entrena en vivo: casos, role-playing, supervisión, alguien que te devuelve lo que hiciste bien y lo que conviene ajustar.\n\nLas dos cosas hacen falta.\n\n—\nChristian Arpa · Psicólogo (UBA) · MBSR Teacher (GMC)\nDirijo el Diplomado en Psicoterapia Basada en Procesos.\n\n#psicologia #act #mindfulness #psicoterapia #clinica #saludmental #formacion",
+      "publicado_en": "2026-12-07T20:57:59-03:00",
+      "media_id": "18082080107574170"
     }
   ]
 }
